@@ -49,3 +49,22 @@ How to View
 Open the Jupyter Notebook in this repository to explore the data cleaning, analysis, visualisations, and business recommendations.
 
 Note: The dataset files are not included in this repository.
+
+Project Visualisations
+
+1. Monthly Revenue by City
+![Monthly Revenue](monthly_revenue.png)
+
+2. Plus vs Free Customer Analysis
+![Plus vs Free](plus_vs_free.png)
+
+ 3. Order Value by Product Category
+![Category Boxplot](category_boxplot.png)
+
+ 4. Correlation Analysis
+![Correlation Pairplot](correlation_pairplot.png)
+
+
+
+
+
